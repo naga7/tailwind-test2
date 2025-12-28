@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@plugin './hero.js';
+/* Note: You may need to change the path to fit your project structure */
+@source '../../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+.borel-regular {
+  font-family: "Borel", cursive;
+  font-weight: 800;
+  font-style: normal;
+}
+.active {
+  background-color: black;
+  color: white;
+}
